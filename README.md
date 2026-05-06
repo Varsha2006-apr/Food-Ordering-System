@@ -1,0 +1,1 @@
+A web-based Food Ordering System developed using HTML, CSS, JavaScript, and PHP. The application allows users to register, log in, browse food items, and place orders with a simple and user-friendly interface. It demonstrates basic full-stack development with frontend design and backend integration using MySQL.
